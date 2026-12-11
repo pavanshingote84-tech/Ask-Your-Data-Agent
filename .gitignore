@@ -1,0 +1,9 @@
+venv/
+.env
+__pycache__/
+*.pyc
+pip-cache/
+app_backup.py
+data/*.db
+*.sqlite
+*.sqlite3
